@@ -1,0 +1,75 @@
+/*
+Types of selectors
+
+1.) element selector (tagname)
+2.) class selector (.anyname)
+3.) id selector (#anyname)
+4.) universal selector (*)
+
+*/
+
+
+/* h1{
+    color: red;
+}
+
+.abc{
+    color: blue;
+}
+
+#xyz{
+    color: green;
+}
+
+*{
+    color: maroon;
+} */
+
+
+/* 
+.abc{
+    color:red;
+    font-size: 40px;
+    font-family: sans-serif;
+    font-weight: 100;
+    font-style: italic;
+    text-decoration: line-through;
+    text-transform: lowercase;
+    text-align: center;
+    text-shadow: 10px 10px 10px gray;
+    background-color: blue ;
+} */
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.container{
+    /* color: red;
+    min-height: 100vh;
+    background: url(https://images.unsplash.com/photo-1756547275349-7c7d668f3ce3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; */
+    /* width: 25%; */
+
+}
+
+
+.box-1{
+height: 200px;
+background: red;
+/* margin: 20px; */
+padding: 30px;
+border: 10px groove black;
+border-radius: 100px 0 100px 0;
+}
+
+.box-2{
+height: 200px;
+background:blue;
+margin: 100px 100px 0 0;
+}

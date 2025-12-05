@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.spinner {
+  height: 200px;
+  width: 200px;
+  border: 10px solid black;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+  animation: spin 2s ease-in 2s infinite alternate;
+  border-radius: 50%;
+  border-left-color: transparent;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg) ;
+  }
+
+  100% {
+    transform: rotate(360deg) ;
+  }
+}
+
+.spinner img {
+  height: 100%;
+  width: 100%;
+  transition: 1s;
+}
+
+.spinner img:hover {
+  /* transform: rotate(360deg) scale(2); */
+  /* filter: blur(10px); */
+}
+
+
+
+
+
+/* https://themewagon.github.io/famms/ */
